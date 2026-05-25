@@ -1,4 +1,4 @@
-# Elysium Journal — Architecture Showcase
+# Elysium Journal: Architecture Showcase
 
 **Live:** [elysiumjournal.com](https://elysiumjournal.com)
 
